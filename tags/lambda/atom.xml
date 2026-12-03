@@ -5,8 +5,27 @@
     <link rel="self" type="application/atom+xml" href="https://blog.changki123.click/tags/lambda/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://blog.changki123.click"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-01-24T00:00:00+00:00</updated>
+    <updated>2026-12-03T00:00:00+00:00</updated>
     <id>https://blog.changki123.click/tags/lambda/atom.xml</id>
+    <entry xml:lang="en">
+        <title>[re:Invent 2026] SVS402 실습 정리: Lambda Web Function + Aurora DSQL + Amplify Gen 3</title>
+        <published>2026-12-03T00:00:00+00:00</published>
+        <updated>2026-12-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.changki123.click/261203-01-reinvent-svs402/"/>
+        <id>https://blog.changki123.click/261203-01-reinvent-svs402/</id>
+        
+        <summary type="html">&lt;p&gt;re:Invent 2026 워크숍 SVS402에서 API, 데이터베이스, 프런트엔드를 모두 AWS 서버리스로 구성해 쇼핑몰(ShopLite)을 만든 과정을 정리합니다.&lt;&#x2F;p&gt;</summary>
+        
+    </entry>
     <entry xml:lang="en">
         <title>서버리스의 실질적인 시스템 이점 - 유저 편의성을 넘어서</title>
         <published>2026-01-24T00:00:00+00:00</published>
